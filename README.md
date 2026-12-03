@@ -4,8 +4,8 @@ ICAO airport codes.
 
 ## Example
 
-``` javascript
-var icao = require('icao');
+```javascript
+import { icao } from 'icao';
 
 icao['KOAK'];
 // => [37.7211111111, -122.220555556]
@@ -13,17 +13,17 @@ icao['KOAK'];
 
 ## Installation
 
-``` bash
+```bash
 $ npm install icao
 ```
 
 ## API
 
-``` javascript
-var icao = require('icao');
+```javascript
+import { icao } from 'icao';
 ```
 
-### icao
+### `icao`
 
 An _Object_ whose keys are ICAO codes and values are arrays with the latitude
 and longitude of the airport that the ICAO code is assigned to.
